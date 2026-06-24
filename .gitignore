@@ -1,0 +1,26 @@
+﻿# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Generated OpenAI/fine-tuning artifacts
+train.jsonl
+test_prompts.jsonl
+eval_results_preview.json
+fine_tuning_json/*.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

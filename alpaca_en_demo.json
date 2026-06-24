@@ -1,0 +1,33 @@
+[
+  {
+    "instruction": "Describe a process of making crepes.",
+    "input": "",
+    "output": "Making crepes is an easy and delicious process! Here are step-by-step instructions on how to make them:\n\n1. Assemble your ingredients. For basic crepes, you'll need: 1 cup all-purpose flour, 2 eggs, 1/2 cup milk, 1/2 cup water, 1/4 teaspoon salt, and 2 tablespoons melted butter.\n\n2. Mix the batter: In a large mixing bowl, whisk together the flour and the eggs. Gradually add the milk and water, stirring constantly to ensure that there are no lumps. Add salt and melted butter, and mix well.\n\n3. Let the batter rest: If you can, let the batter sit for an hour or so. This will help the flour to absorb the liquid and make the crepes more tender.\n\n4. Heat your pan: Preheat a non-stick pan over medium heat. Lightly butter the pan or use cooking spray to prevent the crepes from sticking.\n\n5. Pour the batter: Using a ladle or a measuring cup, pour a small amount of batter (about 1/4 cup) onto the center of the pan. Immediately tilt the pan in a circular motion to spread the batter evenly and thinly over the bottom of the pan.\n\n6. Cook the crepe: Cook the crepe for 1-2 minutes until the bottom is lightly golden. Carefully loosen the edges with a spatula and flip the crepe over to cook the other side for another minute.\n\n7. Remove and repeat: Gently slide the crepe onto a plate, and then repeat the process with the remaining batter. Remember to re-butter the pan between each crepe if necessary.\n\n8. Fill and serve: Fill your cooked crepes with your desired filling, such as fresh fruit, whipped cream, Nutella, or ham and cheese. Roll or fold, and serve immediately. Enjoy!"
+  }
+
+]
+
+//You are a medical data analysis expert skilled at time prediction from structured clinical information.
+//    Predict the following three values at once and output only three numbers separated by English commas：
+//1) surgery_duration_min（minutes）, 2) anesthesia_duration_min（minutes）, 3) length of hospital stay in days
+//Output example：999, 999, 999
+//    Patient information：
+//    age：4
+//sex：female
+//surgery_type：elective_non_day_surgery
+//patient_source：inpatient
+//height：100.0
+//weight：16.0
+//primary_discharge_diagnosis：choledochal_cyst
+//patient_department：pediatric_surgery_unit
+//receiving_department：anesthesiology_unit
+//performed_surgery：laparoscopic_choledochal_cyst_resection+hepatic_hilum_bile_ductoplasty+intestinal_adhesiolysis
+//ASA_grade：Ⅱ
+//surgery_grade：level_IV_surgerySome fields in patient information are intraoperative monitoring data, as follows,
+//This information can be used to predict length_of_stay_days:
+//('RR_mean：mean respiratory rate', 'RR_std：standard deviation of respiratory rate',
+//'RR_apnea_ratio：RR = 0 (or <6) ratio', 'RR_delta：mean RR in final segment minus mean RR in initial segment',
+//'SpO2_mean：SpO₂ mean value', 'SpO2_min：SpO₂ minimum value', 'SpO2_std：SpO₂ standard deviation',
+//'SpO2_hypoxia_ratio：SpO₂ < 90%  ratio', 'SpO2_recovery：mean value within 10 minutes after the nadir minus nadir SpO2',
+//'ETCO2_mean：ETCO₂ mean value', 'ETCO2_std：ETCO₂ standard deviation', 'ETCO2_hyper_ratio：ETCO₂ > 45  ratio',
+//'ETCO2_hypo_ratio：ETCO₂ low, e.g. <35ratio', 'ETCO2_slope：ETCO₂ overall trend slope')
